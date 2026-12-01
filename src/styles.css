@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #edf3f7;
+  --color-ink: #142f45;
+  --color-muted: #50677a;
+  --color-line: #cad8e2;
+  --color-cobalt: #225bb0;
+  --color-cobalt-dark: #174786;
+  --color-signal: #f3a654;
+  --color-sky: #dcebf5;
+  --font-sans: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+}
+
+:root {
+  font-family: var(--font-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+html { scroll-behavior: smooth; }
+
+body { margin: 0; min-width: 320px; }
+
+.brand-mark {
+  display: inline-flex;
+  width: 2.3rem;
+  height: 2.3rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.65rem;
+  background: var(--color-ink);
+  color: white;
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: -0.12em;
+  padding-right: 0.15rem;
+}
+
+.nav-link {
+  display: inline-flex;
+  min-height: 2.5rem;
+  align-items: center;
+  border-radius: 0.65rem;
+  padding: 0 0.85rem;
+  white-space: nowrap;
+}
+
+.nav-link:hover { background: white; color: var(--color-ink); }
+.nav-link:focus-visible { outline: 3px solid var(--color-cobalt); outline-offset: 2px; }
+
+.focus-panel {
+  background: radial-gradient(circle at 100% 0%, #3776c4 0, transparent 45%), #173f70;
+}
+
+.challenge-card { transition: border-color 160ms ease; }
+.challenge-card:hover { border-color: #8caac4; }
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 10;
+  border-radius: 0.5rem;
+  background: white;
+  padding: 0.7rem 1rem;
+  color: var(--color-ink);
+  font-weight: 700;
+}
+
+.skip-link:focus { top: 1rem; outline: 3px solid var(--color-cobalt); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .challenge-card { transition: none; }
+}
